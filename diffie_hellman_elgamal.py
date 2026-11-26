@@ -20,6 +20,7 @@ Alur studi kasus (sesuai materi Pertemuan 9):
   TAHAP 4  ElGamal - Dekripsi  : Alice mendekripsi dengan kunci privat x, lalu memeriksa penanda sesi K
 """
 
+
 import random
 
 _rng = random.SystemRandom()
